@@ -1,11 +1,10 @@
 # Hi, I'm Duminda Nayanajith Pathirana 👋
 ### Senior SDET & Quality Engineering Lead
-**[LinkedIn](https://linkedin.com/in/dnpathirana) **
+[LinkedIn](https://linkedin.com/in/dnpathirana)
 
 ---
 
 ## 🚀 Professional Summary
-
 Accomplished **Senior SDET and Quality Engineering Lead** with a proven track record of architecting scalable automation frameworks and leading high-performing QA initiatives across Healthcare Insurance, Finance, Telecom, and Capital Markets. 
 
 Expert in defining end-to-end test strategies for complex enterprise applications, effectively bridging the gap between business requirements and engineering excellence. Deep technical expertise across multi-tier ecosystems (UI, API, Cloud, and Databases) utilizing modern test stacks, modernizing legacy BDD frameworks, and integrating quality gates into CI/CD pipelines to accelerate release velocity.
