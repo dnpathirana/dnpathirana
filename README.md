@@ -63,9 +63,3 @@ Expert in defining end-to-end test strategies for complex enterprise application
 
 ---
 
-## 📊 GitHub Metrics
-
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=dnpathirana&show_icons=true&theme=radial" alt="GitHub Stats" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dnpathirana&layout=compact&theme=radial" alt="Top Languages" height="150" />
-</p>
